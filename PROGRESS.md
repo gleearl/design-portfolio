@@ -68,6 +68,7 @@ To check before publishing:
 - Which employer and client work can be shown publicly.
 
 ## Change log
+- 2026-12-26: Per Glee: covers on /works/doctor-interviews/ and /works/easyfs/ load faster. Each now has WebP copies at 720, 1080, 1200 and 2040 px wide (cover-<width>.webp, quality 90, same 2400:1180 shape so the cursor overlay still lines up), picked per screen with srcset and sizes, and requested first with fetchpriority="high". cover.jpg stays as the source and fallback, and for the home cards and /works/ list. If a cover changes, remake its WebP copies.
 - 2026-10-26: Per Glee: ChatGPT added to /resume/ Tools. PDF regenerated, still 1 page.
 - 2026-10-26: Per Glee: /resume/ Tools list says Claude instead of Claude Code (Glee uses all of Claude's apps). PDF regenerated, still 1 page.
 - 2026-10-26: Per Glee: /resume/ interviews bullet no longer gives participant or topic counts. PDF regenerated, still 1 page.
